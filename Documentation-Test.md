@@ -1,1 +1,5 @@
-Documentation Page 1 
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
